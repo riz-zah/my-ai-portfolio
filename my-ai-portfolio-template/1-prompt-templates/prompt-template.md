@@ -29,14 +29,14 @@ Tone: Friendly, clear and educational.
 ## Scores (1 to 5)
 | Tool | Version | Relevance | Format | Tone | Accuracy |
 |------|---------|-----------|--------|------|----------|
-| ChatGPT | before | 6 | 5 | 4 | 3 |
+| ChatGPT | before | 5 | 4 | 4 | 3 |
 | ChatGPT | after | 5 | 4 | 3 | 2 |
 | Gemini | before | 5 | 4 | 3 | 2 |
 | Gemini | after | 4 | 3 | 2 | 1 |
-| Claude | before | 7 | 6 | 5 | 4 |
-| Claude | after | 6 | 5 | 4 | 3 |
+| Claude | before | 5 | 4 | 4 | 4 |
+| Claude | after | 4 | 3 | 3 | 3 |
 | Copilot | before | 5 | 4 | 3 | 2 |
-| Copilot | after | 7 |6  | 5 | 4 |
+| Copilot | after | 5 | 3 | 3 | 2 |
 
 ## Failure observed
 
